@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visual Recipe Project</title>
+    <link rel="stylesheet" href="new.css">
+</head>
+<body>
+
+    <div class="recipe-card">
+        <!-- Feature 1: Hero Image with Overlay -->
+        <div class="hero">
+            <img src="/pasta-butter-parmesan-1.jpg" alt="Pasta">
+            <div class="hero-tag">Best Seller</div>
+        </div>
+
+        <div class="content">
+            <h1>Garlic Butter Spaghetti</h1>
+            <p class="description">A 15-minute gourmet meal using pantry staples.</p>
+
+            <!-- Feature 2: Interactive Tabs (CSS Only) -->
+            <div class="tabs">
+                <input type="radio" name="tab" id="ingred" checked>
+                <label for="ingred">Ingredients</label>
+                
+                <input type="radio" name="tab" id="steps">
+                <label for="steps">Method</label>
+
+                <!-- Ingredients Panel -->
+                <div class="tab-content" id="ingred-content">
+                    <div class="checklist">
+                        <label class="item"><input type="checkbox"> 200g Spaghetti</label>
+                        <label class="item"><input type="checkbox"> 3 Garlic Cloves</label>
+                        <label class="item"><input type="checkbox"> 2tbsp Salted Butter</label>
+                        <label class="item"><input type="checkbox"> Fresh Parsley</label>
+                    </div>
+                </div>
+
+                <!-- Steps Panel with Step Images -->
+                <div class="tab-content" id="steps-content">
+                    <div class="step-row">
+                        <div class="step-num">01</div>
+                        <p>Boil pasta in salted water until al dente.</p>
+                    </div>
+                    <div class="step-row">
+                        <div class="step-num">02</div>
+                        <p>Sauté garlic in butter until golden brown.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Feature 3: Photo Gallery Grid -->
+            <div class="gallery">
+                <img src="/prepare.jpg" alt="Prep">
+                <img src="/istockphoto-927414864-1024x1024.jpg" alt="Cook">
+                <img src="/plating.jpg" alt="Plated">
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

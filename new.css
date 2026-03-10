@@ -1,0 +1,42 @@
+:root {
+    --accent: #ff4757;
+    --dark: #2f3542;
+    --gray: #f1f2f6;
+}
+
+body { font-family: 'Segoe UI', sans-serif; background: var(--gray); padding: 20px; display: flex; justify-content: center; }
+
+.recipe-card { width: 100%; max-width: 450px; background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+
+/* Image Features */
+.hero { position: relative; height: 250px; }
+.hero img { width: 100%; height: 100%; object-fit: cover; }
+.hero-tag { position: absolute; top: 15px; left: 15px; background: var(--accent); color: white; padding: 5px 12px; border-radius: 20px; font-size: 12px; font-weight: bold; }
+
+.content { padding: 25px; }
+h1 { color: var(--dark); margin-bottom: 5px; }
+.description { color: #1b62dd; font-size: 14px; margin-bottom: 20px; }
+
+/* Feature: Pure CSS Tabs */
+.tabs { display: flex; flex-wrap: wrap; }
+.tabs input[type="radio"] { display: none; }
+.tabs label { padding: 10px 20px; cursor: pointer; border-bottom: 2px solid transparent; color: #528ac9; font-weight: bold; }
+
+.tab-content { width: 100%; display: none; padding-top: 20px; }
+
+/* Logic: If radio is checked, show corresponding content */
+#ingred:checked ~ label[for="ingred"], #steps:checked ~ label[for="steps"] { color: #1b62dd; border-bottom: 2px solid var(--accent); }
+#ingred:checked ~ #ingred-content, #steps:checked ~ #steps-content { display: block; }
+
+/* Feature: Ingredient Checklist Highlight */
+.item { display: block; padding: 8px 0; border-bottom: 1px solid #5071f5; cursor: pointer; }
+.item input { margin-right: 10px; accent-color: var(--accent); }
+.item:has(input:checked) { text-decoration: line-through; color: #15385c; }
+
+/* Feature: Image Gallery Grid */
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 25px; }
+.gallery img { width: 100%; height: 80px; object-fit: cover; border-radius: 8px; filter: grayscale(30%); transition: 0.3s; }
+.gallery img:hover { filter: grayscale(0%); transform: scale(1.05); }
+
+.step-row { display: flex; gap: 15px; margin-bottom: 15px; }
+.step-num { background: var(--gray); width: 30px; height: 30px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; color: var(--accent); flex-shrink: 0; }
